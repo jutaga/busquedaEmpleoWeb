@@ -1,0 +1,48 @@
+{
+  "name": "devjobs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon ./index.js",
+    "web": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "nodemonConfig": {
+    "ignore": [
+      "web/**"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-mongo": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.8",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "sanitize-html": "^2.18.2",
+    "shortid": "^2.2.17",
+    "slug": "^12.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "nodemon": "^3.1.14"
+  }
+}
